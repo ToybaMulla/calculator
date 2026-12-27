@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?
+family=Roboto:wght@300&family=Ubuntu:wght@300&display=swap');
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Roboto',sans-serif;
+    }
+
+.button{
+    width: 20px;
+    padding: 0 3px;
+    margin: 0 3px;
+    border: 2px solid black;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.row{
+    margin: 8px 0;
+}
+
+.row input{
+    width: 240px;
+    font-size: 20px;
+    margin: 0;
+    padding: 10px 0px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.button{
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.button:hover{
+    background-color: #007bff;
+    color: white;
+    transform: scale(1.05);
+    box-shadow: blue;
+}
+
+.button:active{
+    transform: scale(0.95);
+}
+
+.input{
+    width: 240px;
+    height: 40px;
+    font-size: 24px;
+    margin-bottom: 10px;
+    border: 2px solid;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+button{
+    border-radius: 12px;
+    transform: 0.2s;
+}
+
+.button:hover{
+    background: #e94560;
+    transform: translateY(-2px);
+}
